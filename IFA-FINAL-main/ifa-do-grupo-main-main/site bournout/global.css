@@ -1,0 +1,94 @@
+body {
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff; /* branco puro */
+}
+
+nav a {
+  color: inherit; /* herda a cor do body */
+  text-decoration: none;
+  padding: 8px;
+}
+
+nav a:hover {
+  color: #ffcc00; /* destaque no hover */
+}
+
+body.dark-mode .container.grid{ 
+   background-color: rgb(6, 28, 126);
+}
+
+
+body.dark-mode .related{ 
+   background-color: rgb(99, 95, 95);
+}
+
+body.dark-mode .toc{ 
+   background-color: rgb(99, 95, 95);
+}
+
+body.dark-mode .open{ 
+   background-color: rgb(99, 95, 95);
+}
+
+
+
+body.dark-mode nav{ 
+   background-color: rgb(99, 95, 95);
+}
+
+
+body.dark-mode .breadcrumb{ 
+   background-color: rgb(99, 95, 95);
+}
+
+body.dark-mode #top { 
+   background-color: rgb(99, 95, 95);
+}
+
+body.dark-mode .container { 
+   background-color: rgb(99, 95, 95);
+}
+
+body.dark-mode .alert-red{
+   background-color: rgb(99, 95, 95);
+}
+
+body.dark-mode .alert-yellow{
+   background-color: rgb(99, 95, 95);
+}
+body.dark-mode .highlight{
+   background-color: rgb(99, 95, 95);
+}
+body.dark-mode .alert-blue {
+  background-color: rgb(99, 95, 95);
+}
+
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode a {
+  color: #ffffff !important;
+}s
+    button {
+      padding: 10px 20px;
+      margin: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #007bff;
+      color: white;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
